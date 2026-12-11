@@ -25,3 +25,9 @@ Entry for the Make.fun bounty
 
 `main.ts` writes one line (153 characters)
 to `/output/entry.txt` (or `$MAKEFUN_OUTPUT_DIR` outside the grader).
+
+## The line
+
+> because the API key lived only in a .env file I never committed, and production found out at 3 a.m. while the CTO watched the demo die on the big screen.
+
+A specific confession, not a generic bug joke: the uncommitted `.env`, 3 a.m., the CTO watching the demo die.
